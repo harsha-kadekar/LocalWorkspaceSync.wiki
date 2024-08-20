@@ -56,17 +56,16 @@ To setup cron job, we will use `python-crontab` module - https://pypi.org/projec
 | TaskId | Task                                                                          |
 | ------ | ----------------------------------------------------------------------------- |
 | M1     | Setup Project Repository in Github                                            |
-| M2     | Setup the initial LocalWorkspaceSyncConfig Script                             |
-| M3     | Setup the initial LocalWorkspaceSyncExecutor Script                           |
-| M4     | Develop the install option of the LocalWorkspaceSyncConfig Script             |
-| M5     | Write the Configuration File                                                  |
-| M6     | Create the Cron job based on the user input                                   |
-| M7     | Develop the update option of the LocalWorkspaceSyncConfig Script              |
-| M8     | Develop the delete option of the LocalWorkspaceSyncConfig Script              |
-| M9     | Read configuration in the LocalWorkspaceExecutor Script                       |
-| M10    | List all the sub files and sub folders based on the configured folder         |
-| M11    | Copy the folders to the destination location                                  |
-| M12    | Exclude files and folders based on the modification time                      |
-| M13    | Exclude files and folders based on the exclusion pattern set in configuration |
-| M14    | End to End testing                                                            |
+| M2     | Setup the initial scripts - config and executor                             |
+| M3     | Develop the install option of the LocalWorkspaceSyncConfig Script             |
+| M4     | Write the Configuration File                                                  |
+| M5     | Create the Cron job based on the user input                                   |
+| M6     | Develop the update option of the LocalWorkspaceSyncConfig Script              |
+| M7     | Develop the delete option of the LocalWorkspaceSyncConfig Script              |
+| M8     | Read configuration in the LocalWorkspaceExecutor Script                       |
+| M9    | List all the sub files and sub folders based on the configured folder         |
+| M10    | Copy the folders to the destination location                                  |
+| M11    | Exclude files and folders based on the modification time                      |
+| M12    | Exclude files and folders based on the exclusion pattern set in configuration |
+| M13    | End to End testing                                                            |
 
