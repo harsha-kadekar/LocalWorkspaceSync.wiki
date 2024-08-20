@@ -65,7 +65,6 @@ To setup cron job, we will use `python-crontab` module - https://pypi.org/projec
 | M8     | Read configuration in the LocalWorkspaceExecutor Script                       |
 | M9    | List all the sub files and sub folders based on the configured folder         |
 | M10    | Copy the folders to the destination location                                  |
-| M11    | Exclude files and folders based on the modification time                      |
-| M12    | Exclude files and folders based on the exclusion pattern set in configuration |
-| M13    | End to End testing                                                            |
+| M11    | Exclude files and folders             |
+| M12    | End to End testing                                                            |
 
